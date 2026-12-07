@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 #include <QApplication>
+#include <QFile>
 #include <QSplashScreen>
 
 #include "DocumentationFigureCreator.h"
@@ -14,6 +15,12 @@ int main(int argc, char** argv)
 	VeyonCore::setupApplicationParameters();
 
 	QApplication app(argc, argv);
+	QFile styleSheetFile(QStringLiteral(":/master/master.qss"));
+	if (styleSheetFile.open(QIODevice::ReadOnly))
+	{
+		app.setStyleSheet(QString::fromUtf8(styleSheetFile.readAll()));
+	}
+
 	app.connect(&app, &QApplication::lastWindowClosed, &QApplication::quit);
 
 	VeyonCore core(&app, VeyonCore::Component::Master, QStringLiteral("Master"));

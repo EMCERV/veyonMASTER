@@ -7,7 +7,6 @@
         <file>host-online.png</file>
         <file>host-dns-error.png</file>
         <file>host-service-error.png</file>
-        <file>host-access-denied.png</file>
         <file>splash.png</file>
         <file>computers.png</file>
         <file>align-grid.png</file>
@@ -22,5 +21,6 @@
         <file>update-realtime-enabled-dark.png</file>
         <file>update-realtime-disabled.png</file>
         <file>update-realtime-disabled-dark.png</file>
+        <file>master.qss</file>
     </qresource>
 </RCC>
